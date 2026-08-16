@@ -1,0 +1,5 @@
+caspian-sdk
+flask
+requests
+openai
+python-dotenv
